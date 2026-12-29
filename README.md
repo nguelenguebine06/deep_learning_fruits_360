@@ -5,6 +5,7 @@ Reconnaissance de six fruits à partir d’images : Apple, Banana, Orange, Tomat
 ![statics/image_fruits.png](statics/image_fruits.png)
 
 Données : Fruits-360, images 100 × 100.
+Source des données : Kaggle/Fruits-360 dataset
 
 Les trois notebooks :
 
