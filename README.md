@@ -52,9 +52,7 @@ SVM (noyau RBF) :
 
 Variante	Macro-F1 test	Accuracy test
 Avec fond (retenue en validation)	0,957	95,6 %
-Sans fond	0,958	95,6 %
-
-Ce notebook contient aussi du code CNN et transfert d’apprentissage, sans résultats enregistrés.
+Sans fond	0,958	95,6 %.
 
 2. Analyse aléatoire
 
